@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>О себе — Заметки на полях</title>
+    <meta
+      name="description"
+      content="Коротко об авторе блога, интересах и контактах."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <a class="skip-link" href="#content">К основному содержимому</a>
+
+      <header class="site-header">
+        <div class="site-header__inner">
+          <a class="brand" href="index.html">Заметки на полях</a>
+          <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html">Главная</a>
+            <a href="about.html" aria-current="page">О себе</a>
+            <a href="index.html#posts">Посты</a>
+            <a href="index.html#contacts">Контакты</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="content" class="about-page">
+        <section
+          class="section about-page__intro"
+          aria-labelledby="about-page-heading"
+        >
+          <h1 id="about-page-heading" class="section__title about-page__title">
+            О себе
+          </h1>
+          <p class="about-page__lead">
+            Меня зовут Алекс; я веду этот блог как кладовую заметок: чтобы не
+            забывать, что сработало в конкретном репозитории или в пятничном
+            эксперименте.
+          </p>
+        </section>
+
+        <section
+          class="section about block-card"
+          aria-labelledby="about-facts-heading"
+        >
+          <h2 id="about-facts-heading" class="section__title">Немного фактов</h2>
+          <ul class="about-page__facts">
+            <li>
+              Больше десяти лет пишу на Python — от скриптов в корпоративной
+              среде до мелких open-source-утилит.
+            </li>
+            <li>
+              Считаю, что тесты и линтеры — это несущие стены: без них
+              «рефакторинг» слишком часто превращается в угадывание.
+            </li>
+            <li>
+              Люблю думать в терминах сценариев: «как новый человек в проекте
+              сделает X за пять минут».
+            </li>
+            <li>
+              Вне работы: иногда бег, иногда плойлисты под кодинг, и редкие
+              поездки без ноутбука.
+            </li>
+          </ul>
+        </section>
+
+        <section
+          class="section about block-card"
+          aria-labelledby="about-contacts-heading"
+        >
+          <h2 id="about-contacts-heading" class="section__title">Связаться</h2>
+          <p class="about-page__contact-text">
+            Предложения по темам, опечатки и воплощённые в жизнь улучшения
+            приветствуются.
+          </p>
+          <p class="about-page__contact-line">
+            Почта:
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </p>
+          <p class="about-page__contact-line">
+            Код вокруг блога и черновики заметок — в
+            <a
+              href="https://github.com"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            (когда буду вынесу репозиторий в публичный вид).
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <span>© 2026 Заметки на полях</span>
+          <a href="index.html">← На главную</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
