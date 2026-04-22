@@ -114,6 +114,11 @@ a:focus-visible {
   color: var(--accent);
 }
 
+.nav a[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 main {
   max-width: 960px;
   margin: 0 auto;
@@ -159,6 +164,34 @@ main {
   font-size: 1.05rem;
 }
 
+.hero__cta {
+  margin: 1.5rem 0 0;
+}
+
+.text-button {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--surface);
+  background: var(--accent);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.text-button:hover {
+  color: var(--surface);
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.text-button:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 3px;
+}
+
 .about {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -173,6 +206,69 @@ main {
 }
 
 .about p:last-child {
+  margin-bottom: 0;
+}
+
+/* Страница «О себе» */
+
+.about-page {
+  max-width: var(--max-width);
+  padding-top: 0.5rem;
+}
+
+.about-page__title {
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+}
+
+.about-page__intro {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+.about-page__lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.block-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.block-card .section__title {
+  margin-top: 0;
+}
+
+.about-page__facts {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.about-page__facts li {
+  padding-left: 0.15rem;
+}
+
+.about-page__contact-text {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+}
+
+.about-page__contact-line {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+}
+
+.about-page__contact-line:last-of-type {
   margin-bottom: 0;
 }
 

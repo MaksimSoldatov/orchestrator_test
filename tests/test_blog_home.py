@@ -18,9 +18,9 @@ def test_blog_home_has_viewport_and_lang():
     assert '<html lang="ru">' in HTML
 
 
-def test_blog_home_has_header_about_posts_footer():
+def test_blog_home_has_header_nav_posts_footer():
     assert "<header" in HTML and "site-header" in HTML
-    assert 'id="about"' in HTML
+    assert 'href="about.html"' in HTML
     assert 'id="posts"' in HTML
     assert "<footer" in HTML and "site-footer" in HTML
 
@@ -35,3 +35,4 @@ def test_blog_home_links_have_interaction_stylesheet_rules():
     assert "a:focus-visible" in styles
     assert ".post-card:hover" in styles
     assert ".post-card:focus-visible" in styles
+    assert "aria-current" in styles
