@@ -18,9 +18,7 @@ def multiply(a: Number, b: Number) -> Number:
 
 
 def divide(a: Number, b: Number) -> float:
-    """Return ``a / b`` as a float.
-
-    Note: this implementation does not guard against ``b == 0`` yet — one of
-    the demo issues asks the agent to fix exactly that.
-    """
+    """Return ``a / b`` as a float."""
+    if b == 0:
+        raise ValueError("division by zero")
     return a / b
